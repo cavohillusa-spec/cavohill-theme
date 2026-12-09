@@ -9,6 +9,36 @@
  */
 {
   "sections": {
+    "cavo_home_hero_Fg6whP": {
+      "type": "cavo-home-hero",
+      "name": "CAVO HILL Hero",
+      "settings": {
+        "image": "shopify://shop_images/hf_20261208_151618_4153aa3e-a97e-4db4-ab00-e2d64e8ecfde_1.png",
+        "mobile_image": "shopify://shop_images/hf_20261208_150838_988be625-db80-44ec-8050-76eb1047369d_1.png",
+        "image_alt": "CAVO HILL Christmas collection",
+        "desktop_image_position": "center center",
+        "mobile_image_position": "center center",
+        "desktop_height": 680,
+        "desktop_heading_size": 64,
+        "mobile_aspect_ratio": "4 / 5",
+        "eyebrow": "CHRISTMAS SALE · LIMITED-TIME OFFER",
+        "heading": "The Christmas Edit",
+        "offer": "Enjoy 15% off with code XMAS15",
+        "button_label_1": "SHOP WOMEN",
+        "button_link_1": "",
+        "button_label_2": "SHOP MEN",
+        "button_link_2": "",
+        "mobile_heading_size": 36,
+        "mobile_bottom": 20,
+        "mobile_alignment": "center",
+        "overlay_opacity": 40,
+        "text_color": "#FFFFFF",
+        "eyebrow_bg": "#642D2C",
+        "button_bg": "#F7F4ED",
+        "button_text": "#38312B",
+        "secondary_border_color": "#FFFFFF"
+      }
+    },
     "image_banner": {
       "type": "image-banner",
       "blocks": {
@@ -43,6 +73,7 @@
         "text_he3P6a",
         "button"
       ],
+      "disabled": true,
       "settings": {
         "image": "shopify://shop_images/hf_20261208_151618_4153aa3e-a97e-4db4-ab00-e2d64e8ecfde_1.png",
         "image_overlay_opacity": 40,
@@ -214,6 +245,7 @@
     }
   },
   "order": [
+    "cavo_home_hero_Fg6whP",
     "image_banner",
     "featured_collection_UTi6LU",
     "featured_collection_8UKHCK",
