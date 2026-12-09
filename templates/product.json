@@ -30,14 +30,14 @@
         "usp_shipping": {
           "type": "hh_usp",
           "settings": {
-            "text": "Free US shipping",
+            "text": "Free shipping",
             "icon": "truck"
           }
         },
         "usp_returns": {
           "type": "hh_usp",
           "settings": {
-            "text": "30-day returns · Customer pays return shipping",
+            "text": "30-day returns",
             "icon": "return"
           }
         },
@@ -73,28 +73,25 @@
         "faq_shipping": {
           "type": "collapsible_tab",
           "settings": {
-            "heading": "Estimated delivery: 5–12 business days",
+            "heading": "FREE US SHIPPING + TRACKING",
             "icon": "none",
-            "content": "<p>All orders ship free within the United States. Orders are processed within 1–3 business days (Monday – Friday, excluding US public holidays) and delivery typically takes another 4–9 business days (Monday – Friday) — 5–12 business days in total. Orders are fulfilled by our international fulfillment partners. You'll receive a tracking link by email as soon as your order is dispatched.</p>",
-            "page": ""
+            "content": "<p>All orders ship free within the United States. Orders are processed within 1–3 business days (Monday – Friday, excluding US public holidays) and delivery typically takes another 4–9 business days (Monday – Friday) — 5–12 business days in total. Orders are fulfilled by our international fulfillment partners. You'll receive a tracking link by email as soon as your order is dispatched.</p>"
           }
         },
         "faq_returns": {
           "type": "collapsible_tab",
           "settings": {
-            "heading": "30-day returns · Customer pays return shipping",
+            "heading": "30 DAY RETURNS",
             "icon": "none",
-            "content": "<p>Not the right fit? Send it back by mail within 30 days of delivery. Items should be unworn and in their original packaging. Return shipping is paid by you: buy your own return label, or ask us for one and the label cost is deducted from your refund. There is no restocking fee.</p>",
-            "page": "refund-policy"
+            "content": "<p>Not the right fit? Send it back by mail within 30 days of delivery. Items should be unworn and in their original packaging. Return shipping is paid by you: buy your own return label, or ask us for one and the label cost is deducted from your refund. There is no restocking fee.</p>"
           }
         },
         "faq_service": {
           "type": "collapsible_tab",
           "settings": {
-            "heading": "Customer service · Contact us",
+            "heading": "CUSTOMER SERVICE",
             "icon": "none",
-            "content": "<p>Questions about sizing, your order or a return? Email <a href=\"mailto:info@cavohill.com\">info@cavohill.com</a> or use the <a href=\"/pages/contact\">contact form</a>. We reply within 1–2 business days, Monday to Friday.</p>",
-            "page": ""
+            "content": "<p>Questions about sizing, your order or a return? Email <a href=\"mailto:info@cavohill.com\">info@cavohill.com</a> or use the <a href=\"/pages/contact\">contact form</a>. We reply within 1–2 business days, Monday to Friday.</p>"
           }
         },
         "share": {
@@ -139,10 +136,6 @@
     "disclosures": {
       "type": "disclosures",
       "settings": {
-        "heading": "Disclosures",
-        "heading_size": "h2",
-        "open_by_default": false,
-        "color_scheme": "",
         "padding_top": 36,
         "padding_bottom": 0
       }
@@ -155,9 +148,7 @@
           "settings": {
             "icon": "truck",
             "title": "FREE US SHIPPING",
-            "text": "<p>Every order ships free anywhere in the United States. Orders are processed within 1–3 business days.</p>",
-            "link_label": "",
-            "link": ""
+            "text": "<p>Every order ships free anywhere in the United States. Orders are processed within 1–3 business days.</p>"
           }
         },
         "returns": {
@@ -165,9 +156,7 @@
           "settings": {
             "icon": "return",
             "title": "30-DAY RETURNS",
-            "text": "<p>Not the right fit? Return it within 30 days of delivery. Items should be unworn and in their original packaging.</p>",
-            "link_label": "",
-            "link": ""
+            "text": "<p>Not the right fit? Return it within 30 days of delivery. Items should be unworn and in their original packaging.</p>"
           }
         },
         "support": {
@@ -175,27 +164,19 @@
           "settings": {
             "icon": "chat_bubble",
             "title": "CUSTOMER SUPPORT",
-            "text": "<p>Questions about sizing, your order or a return? Our team is available Monday to Friday — see Contact for full details.</p>",
-            "link_label": "",
-            "link": ""
+            "text": "<p>Questions about sizing, your order or a return? Our team is available Monday to Friday — see Contact for full details.</p>"
           }
         }
       },
-      "block_order": [
-        "shipping",
-        "returns",
-        "support"
-      ],
+      "block_order": ["shipping", "returns", "support"],
       "settings": {
         "title": "",
-        "heading_size": "h1",
         "image_width": "third",
         "image_ratio": "adapt",
-        "button_label": "",
-        "button_link": "",
         "columns_desktop": 3,
         "column_alignment": "center",
         "background_style": "none",
+        "button_label": "",
         "color_scheme": "scheme-2",
         "columns_mobile": "1",
         "swipe_on_mobile": false,

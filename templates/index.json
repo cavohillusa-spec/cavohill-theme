@@ -9,95 +9,16 @@
  */
 {
   "sections": {
-    "cavo_home_hero_Fg6whP": {
-      "type": "cavo-home-hero",
-      "name": "CAVO HILL Hero",
-      "settings": {
-        "image": "shopify://shop_images/hf_20261208_151618_4153aa3e-a97e-4db4-ab00-e2d64e8ecfde_1.png",
-        "mobile_image": "shopify://shop_images/hf_20261208_150838_988be625-db80-44ec-8050-76eb1047369d_1.png",
-        "image_alt": "CAVO HILL Christmas collection",
-        "desktop_image_position": "center center",
-        "mobile_image_position": "center center",
-        "desktop_height": 680,
-        "desktop_heading_size": 64,
-        "mobile_aspect_ratio": "4 / 5",
-        "eyebrow": "CHRISTMAS SALE · LIMITED-TIME OFFER",
-        "heading": "The Christmas Edit",
-        "offer": "Enjoy 15% off with code XMAS15",
-        "button_label_1": "SHOP WOMEN",
-        "button_link_1": "",
-        "button_label_2": "SHOP MEN",
-        "button_link_2": "",
-        "mobile_heading_size": 36,
-        "mobile_bottom": 20,
-        "mobile_alignment": "center",
-        "overlay_opacity": 40,
-        "text_color": "#FFFFFF",
-        "eyebrow_bg": "#642D2C",
-        "button_bg": "#F7F4ED",
-        "button_text": "#38312B",
-        "secondary_border_color": "#FFFFFF"
-      }
-    },
-    "image_banner": {
-      "type": "image-banner",
-      "blocks": {
-        "heading": {
-          "type": "heading",
-          "settings": {
-            "heading": "THE WINTER EDIT",
-            "heading_size": "h2"
-          }
-        },
-        "text_he3P6a": {
-          "type": "text",
-          "settings": {
-            "text": "Free shipping on every US order — 30-day returns",
-            "text_style": "body"
-          }
-        },
-        "button": {
-          "type": "buttons",
-          "settings": {
-            "button_label_1": "SHOP WOMEN",
-            "button_link_1": "shopify://collections/women",
-            "button_style_secondary_1": false,
-            "button_label_2": "SHOP MEN",
-            "button_link_2": "shopify://collections/men",
-            "button_style_secondary_2": true
-          }
-        }
-      },
-      "block_order": [
-        "heading",
-        "text_he3P6a",
-        "button"
-      ],
-      "disabled": true,
-      "settings": {
-        "image": "shopify://shop_images/hf_20261208_151618_4153aa3e-a97e-4db4-ab00-e2d64e8ecfde_1.png",
-        "image_overlay_opacity": 40,
-        "image_height": "medium",
-        "image_behavior": "none",
-        "desktop_content_position": "bottom-center",
-        "desktop_content_alignment": "center",
-        "show_text_box": false,
-        "color_scheme": "scheme-5",
-        "stack_images_on_mobile": false,
-        "mobile_content_alignment": "center",
-        "show_text_below": false
-      }
-    },
     "featured_collection_UTi6LU": {
       "type": "featured-collection",
       "name": "t:sections.featured-collection.presets.name",
       "settings": {
         "collection": "women",
         "products_to_show": 4,
-        "title": "Shop Women",
+        "title": "The Women's Christmas Edit",
         "heading_size": "h2",
-        "description": "",
-        "show_description": false,
+        "description": "<p>Discover your new-season favourites.</p>",
+        "show_description": true,
         "description_style": "body",
         "columns_desktop": 4,
         "enable_desktop_slider": false,
@@ -123,10 +44,10 @@
       "settings": {
         "collection": "men",
         "products_to_show": 4,
-        "title": "Shop Men",
+        "title": "The Men's Christmas Edit",
         "heading_size": "h2",
-        "description": "",
-        "show_description": false,
+        "description": "<p>Explore timeless styles for the season.</p>",
+        "show_description": true,
         "description_style": "body",
         "columns_desktop": 4,
         "enable_desktop_slider": false,
@@ -175,13 +96,13 @@
       ],
       "name": "t:sections.collection-list.presets.name",
       "settings": {
-        "title": "Shop by category",
+        "title": "Discover the Christmas Collection",
         "heading_size": "h2",
         "image_ratio": "square",
         "columns_desktop": 3,
         "color_scheme": "",
         "show_view_all": false,
-        "columns_mobile": "1",
+        "columns_mobile": "2",
         "swipe_on_mobile": true,
         "padding_top": 36,
         "padding_bottom": 36
@@ -242,11 +163,28 @@
         "padding_top": 40,
         "padding_bottom": 40
       }
+    },
+    "cavo_winter_hero": {
+      "type": "cavo-home-hero",
+      "name": "CAVO HILL homepage hero",
+      "settings": {
+        "image_url": "https://cdn.shopify.com/s/files/1/1046/1413/4024/files/hf_20261208_151618_4153aa3e-a97e-4db4-ab00-e2d64e8ecfde_1.png?v=1796744343",
+        "image_alt": "CAVO HILL Christmas collection",
+        "eyebrow": "CHRISTMAS SALE · LIMITED TIME",
+        "heading": "The Christmas Edit",
+        "offer": "Enjoy 15% OFF your order with code XMAS15",
+        "button_label_1": "SHOP WOMEN",
+        "button_link_1": "/collections/women",
+        "button_label_2": "SHOP MEN",
+        "button_link_2": "/collections/men",
+        "mobile_image_url": "https://cdn.shopify.com/s/files/1/1046/1413/4024/files/hf_20261208_150838_988be625-db80-44ec-8050-76eb1047369d_1.png?v=1796744343",
+        "mobile_image_position": "center center",
+        "desktop_image_position": "center center"
+      }
     }
   },
   "order": [
-    "cavo_home_hero_Fg6whP",
-    "image_banner",
+    "cavo_winter_hero",
     "featured_collection_UTi6LU",
     "featured_collection_8UKHCK",
     "collection_list_QM9DBB",
