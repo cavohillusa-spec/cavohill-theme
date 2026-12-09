@@ -2,10 +2,10 @@
   <div class="cavo-home-hero__media">
     <picture>
       {% if section.settings.mobile_image_url != blank %}
-        <source media="(max-width: 749px)" srcset="{{ section.settings.mobile_image_url | escape }}">
+        <source media="(max-width: 749px)" srcset="{{ section.settings.mobile_image_url | image_url: width: 1200 }}">
       {% endif %}
       {% if section.settings.image_url != blank %}
-        <img class="cavo-home-hero__image" src="{{ section.settings.image_url | escape }}" alt="{{ section.settings.image_alt | escape }}" width="5504" height="3072" fetchpriority="high" loading="eager">
+        <img class="cavo-home-hero__image" src="{{ section.settings.image_url | image_url: width: 2400 }}" srcset="{{ section.settings.image_url | image_url: width: 750 }} 750w, {{ section.settings.image_url | image_url: width: 1200 }} 1200w, {{ section.settings.image_url | image_url: width: 1800 }} 1800w, {{ section.settings.image_url | image_url: width: 2400 }} 2400w" sizes="100vw" alt="{{ section.settings.image_alt | escape }}" width="{{ section.settings.image_url.width }}" height="{{ section.settings.image_url.height }}" fetchpriority="high" loading="eager">
       {% endif %}
     </picture>
     <div class="cavo-home-hero__overlay"></div>
@@ -52,8 +52,8 @@
   "name": "CAVO HILL Hero",
   "settings": [
     {"type":"header","content":"Afbeeldingen"},
-    {"type":"text","id":"image_url","label":"Desktop afbeelding URL (16:9)"},
-    {"type":"text","id":"mobile_image_url","label":"Mobiele afbeelding URL (4:5)"},
+    {"type":"image_picker","id":"image_url","label":"Desktop afbeelding (16:9)"},
+    {"type":"image_picker","id":"mobile_image_url","label":"Mobiele afbeelding (4:5)"},
     {"type":"text","id":"image_alt","label":"Afbeelding alt-tekst","default":"CAVO HILL Christmas collection"},
     {"type":"select","id":"desktop_image_position","label":"Desktop afbeeldingspositie","default":"center center","options":[{"value":"center center","label":"Midden"},{"value":"center top","label":"Boven"},{"value":"center bottom","label":"Onder"},{"value":"left center","label":"Links"},{"value":"right center","label":"Rechts"}]},
     {"type":"select","id":"mobile_image_position","label":"Mobiele afbeeldingspositie","default":"center center","options":[{"value":"center center","label":"Midden"},{"value":"center top","label":"Boven"},{"value":"center bottom","label":"Onder"},{"value":"left center","label":"Links"},{"value":"right center","label":"Rechts"}]},
