@@ -150,3 +150,89 @@ variant-selects {
   }
 }
 /* End custom styles for Swatch display type */
+
+/* CAVO HILL product color photo thumbnails */
+.product__info-container .product-form__input--photo {
+  display: block;
+  margin: 0 0 1.4rem;
+  padding: 0;
+  border: 0;
+}
+
+.product__info-container .product-form__input--photo .form__label {
+  display: block;
+  margin-bottom: 0.6rem;
+}
+
+.product__info-container .hh-photo-swatch-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  justify-content: flex-start;
+  gap: 0.7rem;
+}
+
+.product__info-container .product-form__input--photo-single {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  clip-path: inset(50%);
+  white-space: nowrap;
+  border: 0;
+}
+
+.product__info-container .product-form__input--photo .hh-photo-swatch {
+  display: block;
+  flex: 0 0 56px;
+  width: 56px;
+  min-width: 56px;
+  max-width: 56px;
+  box-sizing: border-box;
+  cursor: pointer;
+  padding: 1px;
+  background: #fff;
+  border: 1px solid #d8d8d8;
+  border-radius: 0;
+  text-align: center;
+  transition: border-color var(--duration-short) ease;
+}
+
+.product__info-container .product-form__input--photo .hh-photo-swatch__frame {
+  display: block;
+  width: 52px;
+  height: 52px;
+  aspect-ratio: 1 / 1;
+  overflow: hidden;
+  background-color: var(--brand-surface);
+}
+
+.product__info-container .product-form__input--photo .hh-photo-swatch__img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.product__info-container .product-form__input--photo .hh-photo-swatch__name,
+.product__info-container .product-form__input--photo .hh-photo-swatch__price {
+  display: none;
+}
+
+.product__info-container .product-form__input--photo input[type='radio']:checked + .hh-photo-swatch {
+  border: 1px solid #1f2b49;
+  outline: 1px solid #1f2b49;
+  outline-offset: 1px;
+}
+
+.product__info-container .product-form__input--photo input[type='radio']:focus-visible + .hh-photo-swatch {
+  outline: 2px solid var(--brand-accent);
+  outline-offset: 2px;
+}
+
+.product__info-container .product-form__input--photo input[type='radio'].disabled + .hh-photo-swatch {
+  opacity: 0.45;
+}
